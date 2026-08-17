@@ -1,11 +1,11 @@
-class TaskManager {
+class AdministraTareas {
   constructor() {
     //Elementos DOM
     this.txtTarea = document.getElementById("txtTarea");
     this.btnGuardar = document.getElementById("btnGuardar");
     this.lista = document.getElementById("lista");
 
-    //Clase de API LocalStorage
+    //Clase de API de almacenamiento local
     class StorageService {
     constructor(key) {
     this.key = key;
@@ -117,4 +117,4 @@ class TaskManager {
 }
 
 // Instanciar la clase para arrancar la aplicación
-const app = new TaskManager();
+const app = new AdministraTareas();
