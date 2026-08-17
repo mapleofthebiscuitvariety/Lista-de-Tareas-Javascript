@@ -1,0 +1,53 @@
+/*elementos de bootstrap*/
+
+/*carta y colores de fondo*/
+.card {
+    background-color: #444;
+.bg-primary {
+  --bs-bg-opacity: 1;
+  background-color: rgb(101, 14, 207) !important;
+}
+}
+
+/*colores de buscador*/
+:root {
+    --bs-body-bg: #626262;
+    --bs-border-color: rgba(41, 41, 41, 0.18);
+    --bs-body-color: #fff;
+}
+
+/*color del texto "Ingrese una tarea"*/
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.75);
+  opacity: 1;
+}
+
+/*botón de guardar*/
+.btn-success {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #1a99d7;
+  --bs-btn-border-color: #1b62ad;
+  --bs-btn-hover-bg: #1b62ad;
+  --bs-btn-hover-border-color: #09488a;
+  --bs-btn-hover-color: white;
+}
+
+/*botón de editar*/
+.btn-warning {
+  --bs-btn-color: #ffffff;
+  --bs-btn-bg: #c041e3;
+  --bs-btn-border-color: #74007e;
+  --bs-btn-hover-bg: #8a0096;
+  --bs-btn-hover-border-color: #63016c;
+  --bs-btn-hover-color: white;
+}
+
+/*botón de eliminar*/
+.btn-danger {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #dc3589;
+  --bs-btn-border-color: #8a125c;
+  --bs-btn-hover-bg: #8a125c;
+  --bs-btn-hover-border-color: #640941;
+  --bs-btn-hover-color: white;
+}
